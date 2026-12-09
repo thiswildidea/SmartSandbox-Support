@@ -1,0 +1,4 @@
+# 手册与配图按字节比对：生成器从 SmartSandbox 仓库复制并翻译，
+# 回到源码核对时希望不受 CRLF 转换影响。页面文件按正常文本处理。
+help/*.md -text
+help/**/*.png -text
