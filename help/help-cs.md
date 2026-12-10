@@ -121,6 +121,7 @@ Pískový stůl rozdělí aktuální rozsah 2D mapy na částečnou 3D scénu, c
 
 ## Vyžaduje se předplatné
 Měsíční předplatné SmartSandbox zahrnuje ukládání a otevírání sandboxů, tiskové sestavy a nahrávání videa. Předplaťte si a můžete tuto funkci dál používat.
+- Bez předplatného nelze vodoznak vypnout a zůstává v plné síle. Předplaťte si, abyste jej vypnuli nebo zeslabili.
 - Microsoft Store je nyní nedostupný (vývojová verze nebo dosud nepublikováno). Nainstalujte verzi z obchodu a zkuste to znovu.
 - Předplatné aktivováno
 - Předplatné nebylo dokončeno. Zkuste to později.

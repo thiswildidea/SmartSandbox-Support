@@ -121,6 +121,7 @@ A mesa de areia corta o intervalo atual do mapa 2D em uma cena 3D parcial, facil
 
 ## Assinatura necessária
 A assinatura mensal do SmartSandbox inclui salvar e abrir sandboxes, layouts de impressão e gravação de vídeo. Assine para continuar usando este recurso.
+- Sem assinatura, a marca d'água não pode ser desativada e permanece na intensidade máxima. Assine para desativá-la ou deixá-la mais fraca.
 - A Microsoft Store está indisponível agora (versão de desenvolvimento ou ainda não publicada). Instale a versão da loja e tente novamente.
 - Assinatura ativada
 - A assinatura não foi concluída. Tente novamente mais tarde.

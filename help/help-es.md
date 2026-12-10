@@ -121,6 +121,7 @@ La mesa de arena corta el rango del mapa 2D actual en una escena 3D parcial, lo 
 
 ## Se requiere suscripción
 La suscripción mensual de SmartSandbox incluye: guardar y abrir sandbox, maquetas de impresión y grabación de vídeo. Suscríbete para seguir usando esta función.
+- Sin suscripción, la marca de agua no se puede desactivar y permanece al máximo. Suscríbete para desactivarla o atenuarla.
 - Microsoft Store no está disponible ahora (versión de desarrollo o aún no publicada). Instala la versión de la tienda e inténtalo de nuevo.
 - Suscripción activada
 - La suscripción no se completó. Inténtalo más tarde.

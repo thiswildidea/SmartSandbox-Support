@@ -121,6 +121,7 @@ Tabela piasku dzieli bieżący zakres map 2D na częściową scenę 3D, co ułat
 
 ## Wymagana subskrypcja
 Miesięczna subskrypcja SmartSandbox obejmuje zapisywanie i otwieranie sandboxów, układy wydruku oraz nagrywanie wideo. Zasubskrybuj, aby nadal korzystać z tej funkcji.
+- Bez subskrypcji znaku wodnego nie można wyłączyć, a jego natężenie pozostaje maksymalne. Zasubskrybuj, aby go wyłączyć lub osłabić.
 - Microsoft Store jest teraz niedostępny (wersja programistyczna lub jeszcze nieopublikowana). Zainstaluj wersję ze sklepu i spróbuj ponownie.
 - Subskrypcja aktywna
 - Subskrypcja nie została ukończona. Spróbuj ponownie później.

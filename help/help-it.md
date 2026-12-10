@@ -121,6 +121,7 @@ La tavola di sabbia taglia l'attuale intervallo della mappa 2D in una scena 3D p
 
 ## Abbonamento richiesto
 L'abbonamento mensile di SmartSandbox include: salvataggio e apertura delle sandbox, layout di stampa e registrazione video. Abbonati per continuare a usare questa funzione.
+- Senza abbonamento il marchio non può essere disattivato e resta alla massima intensità. Abbonati per disattivarlo o attenuarlo.
 - Microsoft Store non è disponibile al momento (versione di sviluppo o non ancora pubblicata). Installa la versione dello Store e riprova.
 - Abbonamento attivato
 - Abbonamento non completato. Riprova più tardi.

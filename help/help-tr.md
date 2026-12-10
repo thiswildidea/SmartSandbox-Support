@@ -121,6 +121,7 @@ Kum masası mevcut 2 boyutlu harita aralığını kısmi bir 3 boyutlu sahneye b
 
 ## Abonelik gerekli
 SmartSandbox aylık aboneliği şunları içerir: sandbox kaydetme ve açma, baskı düzenleri ve video kaydı. Bu özelliği kullanmaya devam etmek için abone olun.
+- Abonelik olmadan filigran kapatılamaz ve en yüksek yoğunlukta kalır. Kapatmak veya zayıflatmak için abone olun.
 - Microsoft Store şu anda kullanılamıyor (geliştirme sürümü veya henüz yayımlanmadı). Mağaza sürümünü yükleyip tekrar deneyin.
 - Abonelik etkinleştirildi
 - Abonelik tamamlanmadı. Lütfen daha sonra tekrar deneyin.

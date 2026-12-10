@@ -36,9 +36,11 @@ without waiting for a new release of the app.
 ## Subscription
 
 The monthly subscription `SmartSandboxMonthly` unlocks saving and opening sandboxes,
-new/save-as, print layouts and video recording. When one of those actions is used
-without an active subscription the app shows a subscription dialog and does not
-perform the action. The purchase itself is handled entirely by Microsoft Store.
+new/save-as, print layouts and video recording. Turning the watermark off — or
+making it fainter — is part of the same subscription: without one the watermark
+stays on at full strength. When a protected action is used without an active
+subscription the app shows a subscription dialog and does not perform the action.
+The purchase itself is handled entirely by Microsoft Store.
 
 ## Privacy
 
@@ -85,8 +87,9 @@ details are the difference between a guess and a fix.
 ## 订阅
 
 月度订阅 `SmartSandboxMonthly` 解锁保存与打开沙盘、新建/另存为、出图版式和
-录制视频。未订阅时使用这些功能会弹出订阅提示，且不会执行原操作。购买流程
-完全由 Microsoft Store 处理。
+录制视频。关闭或调淡水印同样属于订阅功能：未订阅时水印始终开启且强度最高。
+未订阅时使用受保护的功能会弹出订阅提示，且不会执行原操作。购买流程完全由
+Microsoft Store 处理。
 
 ## 隐私
 

@@ -37,7 +37,9 @@ There are no accounts, no sign-ins and no passwords inside the application.
   carries no user identifier and no device information. A free public service is
   used, so no API key is configured in the application.
 - **Microsoft Store**: an update check runs at startup and every six hours; a
-  subscription license check runs when a subscription-protected action is used.
+  subscription license check runs when the settings page opens (to show the
+  subscription state and decide whether the watermark can be switched off) and
+  when a subscription-protected action is used.
   These calls carry the app's identity, version and Store license state. If you
   choose to subscribe, the purchase and payment dialog is shown by Microsoft Store.
   The developer never receives your payment details.
@@ -99,8 +101,9 @@ SmartSandbox 没有分析统计、遥测或崩溃上报服务。它不会把你�
 - **ArcGIS 公共服务**（`server.arcgisonline.com`、`geocode.arcgis.com`）：只读的
   底图瓦片、地形瓦片与地名搜索请求。请求携带当前显示的地图范围或你输入的地名，
   不含你的标识，也不含设备信息。使用的是免费公共服务，应用内不配置 API Key。
-- **Microsoft Store**：启动时和每六小时检查一次更新；使用订阅保护的功能时检查
-  订阅许可。这些调用携带应用标识、版本和商店许可状态。若你选择订阅，付款界面
+- **Microsoft Store**：启动时和每六小时检查一次更新；打开设置页时也会读取订阅
+  许可（用于显示订阅状态并决定水印开关是否可用），使用订阅保护的功能时同样会
+  检查。这些调用携带应用标识、版本和商店许可状态。若你选择订阅，付款界面
   由 Microsoft Store 显示，开发者不会收到你的付款信息。
 - **Windows 位置服务**：仅当你选择"设备定位"时使用。结果只用于本机移动地图，
   不会发送给开发者。

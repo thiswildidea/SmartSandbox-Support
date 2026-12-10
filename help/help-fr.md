@@ -121,6 +121,7 @@ Le bac à sable découpe la zone 2D affichée en une scène 3D locale, pour mieu
 
 ## Abonnement requis
 L'abonnement mensuel SmartSandbox comprend : l'enregistrement et l'ouverture de sandbox, la mise en page d'impression et l'enregistrement vidéo. Abonnez-vous pour continuer à utiliser cette fonction.
+- Sans abonnement, le filigrane ne peut pas être désactivé et reste à pleine intensité. Abonnez-vous pour le désactiver ou l'atténuer.
 - Microsoft Store est indisponible pour le moment (version de développement ou pas encore publiée). Installez la version du Store et réessayez.
 - Abonnement activé
 - L'abonnement n'a pas abouti. Réessayez plus tard.

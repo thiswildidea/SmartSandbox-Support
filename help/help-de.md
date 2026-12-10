@@ -121,6 +121,7 @@ Die Sandbox schneidet den aktuellen 2D-Kartenausschnitt als lokale 3D-Szene hera
 
 ## Abonnement erforderlich
 Das Monatsabonnement von SmartSandbox umfasst: Sandboxen speichern und öffnen, Drucklayouts und Videoaufzeichnung. Mit einem Abonnement können Sie diese Funktion weiter nutzen.
+- Ohne Abonnement lässt sich das Wasserzeichen nicht abschalten und bleibt mit voller Stärke. Abonnieren Sie, um es auszuschalten oder abzuschwächen.
 - Microsoft Store ist derzeit nicht erreichbar (Entwicklungsversion oder noch nicht veröffentlicht). Installieren Sie die Store-Version und versuchen Sie es erneut.
 - Abonnement aktiv
 - Abonnement nicht abgeschlossen. Bitte später erneut versuchen.

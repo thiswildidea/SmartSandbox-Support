@@ -121,6 +121,7 @@ The sandbox trims the current 2D map extent into a local 3D scene, making it eas
 
 ## Subscription required
 The SmartSandbox monthly subscription includes saving and opening sandboxes, print layouts, and video recording. Subscribe to keep using this feature.
+- Until you subscribe, the watermark cannot be turned off and stays at full strength. Subscribe to turn it off or make it fainter.
 - Microsoft Store is unavailable right now (development build or not yet published). Install the store release and try again.
 - Subscription activated
 - The subscription did not complete. Please try again later.
